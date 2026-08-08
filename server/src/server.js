@@ -5,7 +5,7 @@ import app from './app.js';
 import connectDB from './config/database.js';
 import initializeSocket from './socket/index.js';
 
-const PORT = process.env.PORT || 8080;
+const PORT = process.env.PORT ||8080;
 
 // Create HTTP server
 const server = http.createServer(app);
